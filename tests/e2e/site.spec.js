@@ -52,3 +52,10 @@ test('legacy home links go home', async ({ page }) => {
   await page.goto('/index.php');
   await expect(page.locator('h1')).toHaveText('Online Tools');
 });
+
+test('contact page shows the right email address', async ({ page }) => {
+  await page.goto('/contact');
+  const link = page.locator('#contact-email');
+  await expect(link).toHaveText('tools@timodenk.com');
+  await expect(link).toHaveAttribute('href', 'mailto:tools@timodenk.com');
+});
