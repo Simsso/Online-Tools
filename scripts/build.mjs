@@ -87,7 +87,7 @@ function homePage() {
   }).join('\n');
   const body = `<div class="hero">
   <h1>Online Tools</h1>
-  <p class="lead">tools.timodenk.com is a collection of online tools. It is being gradually expanded and open source. Everything runs locally in your browser.</p>
+  <p class="lead">tools.timodenk.com is a collection of online tools. I'm adding things here as I need them.</p>
   <div class="search">
     <input type="search" id="tool-search" placeholder="Search ${TOOLS.length} tools…" aria-label="Search tools" autocomplete="off">
     <kbd class="search-hint" aria-hidden="true">/</kbd>
