@@ -19,14 +19,19 @@ gcloud storage rsync dist "$BUCKET" --recursive --delete-unmatched-destination-o
   --exclude='^([\w-]+|index\.php)$' \
   --cache-control='public, max-age=300'
 
-# 2. extension-less copies of every page (/<slug>, /index.php)
+# 2. extension-less copies of every page (/<slug>, /index.php). They are staged under their final
+#    names and copied to the bucket root: "cp file gs://bucket/<slug>" would land in <slug>/ instead,
+#    because that folder already exists.
+staging="$(mktemp -d)"
+trap 'rm -rf "$staging"' EXIT
 pages=()
 for page in dist/*/index.html; do
   slug="$(basename "$(dirname "$page")")"
   [[ "$slug" =~ ^(assets|tools|vendor)$ ]] && continue
   pages+=("$slug")
-  gcloud storage cp "$page" "$BUCKET/$slug" --content-type='text/html; charset=utf-8' --cache-control='public, max-age=300' --quiet
+  cp "$page" "$staging/$slug"
 done
+gcloud storage cp "$staging"/* "$BUCKET/" --content-type='text/html; charset=utf-8' --cache-control='public, max-age=300' --quiet
 
 # 3. delete extension-less copies of pages that no longer exist
 for object in $(gcloud storage ls "$BUCKET/" | sed -n "s#^$BUCKET/\([A-Za-z0-9_-]*\)\$#\1#p"); do
