@@ -61,9 +61,10 @@ ${body}
 <footer class="site-footer">
   <div class="wrap">
     <span>&copy; <a href="https://timodenk.com/">Timo Denk</a></span>
-    <span><a href="${SITE.repo}">Open source</a></span>
+    <span><a href="${SITE.repo}">Open source</a> · <a href="#" data-cookie-settings>Cookies</a></span>
   </div>
 </footer>
+<script src="https://timodenk.com/cookies.js" defer></script>
 <script type="module" src="/assets/js/site.js"></script>
 ${scripts}</body>
 </html>

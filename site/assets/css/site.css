@@ -267,3 +267,13 @@ input[type="color"]::-webkit-color-swatch { border: 0; border-radius: 2px; }
   .site-header, .site-footer, .tool-meta { display: none; }
   .tool { box-shadow: none; border: 0; padding: 0; }
 }
+
+/* ---------- cookie banner (https://timodenk.com/cookies.js) ---------- */
+:root {
+  --ck-bg: var(--surface); --ck-fg: var(--text); --ck-border: 1px solid var(--border);
+  --ck-radius: var(--radius); --ck-button-radius: var(--radius-sm); --ck-font: var(--font); --ck-size: .875rem;
+  --ck-button-border: 1px solid var(--border); --ck-shadow: 0 2px 10px rgba(16, 24, 40, .12);
+}
+@media (prefers-color-scheme: dark) { :root { --ck-shadow: 0 2px 10px rgba(0, 0, 0, .5); } }
+#cookie-banner button:hover { filter: none; border-color: var(--brand); }
+#cookie-banner button { min-width: 4.75em; }
