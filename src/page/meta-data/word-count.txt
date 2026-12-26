@@ -1,3 +1,0 @@
-Word count
-Shows amongst other things how many words and characters a given text contains.
-word;count;text;words;number;characters;chars;unique;sentences;paragraphs

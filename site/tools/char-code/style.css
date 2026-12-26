@@ -1,0 +1,6 @@
+.code-point { display: flex; gap: 18px; align-items: flex-start; padding: 12px 0; border-top: 1px solid var(--border); }
+.code-point-char { font-size: 2.4rem; line-height: 1; min-width: 1.2em; text-align: center; }
+.code-point dl { display: grid; grid-template-columns: max-content 1fr; gap: 4px 14px; margin: 0; font-size: .92rem; }
+.code-point dt { color: var(--muted); }
+.code-point dd { margin: 0; font-family: var(--mono); overflow-wrap: anywhere; white-space: pre-wrap; }
+@media (max-width: 480px) { .code-point dl { grid-template-columns: 1fr; gap: 0; } .code-point dd { margin-bottom: 6px; } }

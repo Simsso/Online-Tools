@@ -1,0 +1,11 @@
+{
+  "title": "Markdown table to HTML",
+  "description": "Converts a Markdown table into the corresponding HTML code.",
+  "category": "text",
+  "keywords": [
+    "markdown",
+    "html",
+    "table",
+    "conversion"
+  ]
+}

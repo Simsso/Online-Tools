@@ -1,0 +1,43 @@
+<div class="grid-2">
+  <div class="field">
+    <label for="input-lifetime">Lifetime</label>
+    <div class="input-group">
+      <input type="text" inputmode="decimal" id="input-lifetime" autocomplete="off" placeholder="e.g. 4" autofocus>
+      <span class="addon">years</span>
+    </div>
+  </div>
+  <div class="field">
+    <label for="input-onetime">One-time payment</label>
+    <div class="input-group">
+      <input type="text" inputmode="decimal" id="input-onetime" autocomplete="off" placeholder="0">
+      <span class="addon">$ / € / …</span>
+    </div>
+  </div>
+  <div class="field">
+    <label for="input-annual">Annual expenses</label>
+    <div class="input-group">
+      <input type="text" inputmode="decimal" id="input-annual" autocomplete="off" placeholder="0">
+      <span class="addon">$ / € / …</span>
+    </div>
+  </div>
+  <div class="field">
+    <label for="input-monthly">Monthly expenses</label>
+    <div class="input-group">
+      <input type="text" inputmode="decimal" id="input-monthly" autocomplete="off" placeholder="0">
+      <span class="addon">$ / € / …</span>
+    </div>
+  </div>
+</div>
+
+<p class="notice error mt" id="error-msg" hidden></p>
+
+<h3>Daily cost</h3>
+<div class="result placeholder" id="output-daily" aria-live="polite">Enter the lifetime and at least one expense.</div>
+<div class="stat-grid" id="breakdown" hidden>
+  <div class="stat"><div class="stat-value" id="out-month"></div><div class="stat-label">per month</div></div>
+  <div class="stat"><div class="stat-value" id="out-year"></div><div class="stat-label">per year</div></div>
+  <div class="stat"><div class="stat-value" id="out-total"></div><div class="stat-label">in total over the lifetime</div></div>
+</div>
+
+<h3>Examples</h3>
+<div class="row" id="examples"></div>

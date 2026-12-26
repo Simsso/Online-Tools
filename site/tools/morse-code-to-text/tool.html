@@ -1,0 +1,21 @@
+<p class="notice">Enter your Morse code with dots <code>.</code>, dashes <code>-</code>, a space between letters and <code>&nbsp;/&nbsp;</code> between words.</p>
+
+<div class="field">
+  <label for="morse-input">Morse code</label>
+  <textarea id="morse-input" class="mono" rows="5" spellcheck="false" autofocus placeholder="... --- ... / .... .."></textarea>
+</div>
+<div class="row mt">
+  <button type="button" class="btn small" id="insert-dot" aria-label="Insert dot" style="min-width: 48px; font-size: 1.4rem; font-weight: 700">·</button>
+  <button type="button" class="btn small" id="insert-dash" aria-label="Insert dash" style="min-width: 48px; font-size: 1.2rem; font-weight: 700">–</button>
+  <button type="button" class="btn small" id="insert-space">Letter gap</button>
+  <button type="button" class="btn small" id="insert-word">Word gap /</button>
+  <button type="button" class="btn small" id="play-btn" disabled>▶ Play</button>
+</div>
+
+<div class="history-head">
+  <h3>Text</h3>
+  <button type="button" class="btn small" data-copy="#text-output">Copy</button>
+</div>
+<div class="output-box mt" id="text-output" aria-live="polite"></div>
+
+<p class="mt">Want to encode text instead? Use the <a href="/text-to-morse-code">text to Morse code translator</a>.</p>

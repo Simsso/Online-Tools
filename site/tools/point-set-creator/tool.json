@@ -1,0 +1,11 @@
+{
+  "title": "Point set creator",
+  "description": "Create a set of points by clicking on a canvas (e.g. for testing of clustering algorithms).",
+  "category": "math",
+  "keywords": [
+    "point",
+    "set",
+    "data",
+    "creation"
+  ]
+}

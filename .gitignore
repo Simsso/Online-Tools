@@ -59,3 +59,8 @@ typings/
 
 # Mac files
 .DS_STORE
+test-results/
+playwright-report/
+dist/
+dist-*/
+test-results-*/

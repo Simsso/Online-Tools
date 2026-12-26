@@ -1,0 +1,29 @@
+{
+  "title": "Hash function",
+  "description": "Computes a hash value using the selected algorithm.",
+  "category": "numbers",
+  "keywords": [
+    "hash",
+    "md4",
+    "md5",
+    "sha1",
+    "sha256",
+    "sha384",
+    "sha512",
+    "sha3",
+    "keccak",
+    "ripemd160",
+    "whirlpool",
+    "blake2",
+    "blake3",
+    "crc32",
+    "adler32",
+    "xxhash",
+    "sm3"
+  ],
+  "info": "A hash function is any function that can be used to map data of arbitrary size to data of fixed size. The values returned by a hash function are called hash values, hash codes, hash sums, or simply hashes. All hashes on this page are computed locally in your browser; your input is never sent anywhere.",
+  "readMore": "https://en.wikipedia.org/wiki/Hash_function",
+  "vendor": [
+    "hash-wasm"
+  ]
+}

@@ -1,0 +1,32 @@
+<div class="field">
+  <label for="user-input">Text</label>
+  <textarea id="user-input" rows="8" autofocus placeholder="Paste the text to search through…"></textarea>
+</div>
+
+<div class="grid-2 mt">
+  <div class="field">
+    <label for="user-input-search">Search</label>
+    <input type="text" id="user-input-search" autocomplete="off" spellcheck="false">
+  </div>
+  <div class="field">
+    <label for="user-input-replace">Replace with</label>
+    <input type="text" id="user-input-replace" autocomplete="off" spellcheck="false">
+  </div>
+</div>
+
+<div class="row mt">
+  <label class="check"><input type="checkbox" id="option-regex" checked> Regular expression</label>
+  <label class="check"><input type="checkbox" id="option-case" checked> Case sensitive</label>
+</div>
+<p class="hint" id="regex-hint">In the replacement, <code>$1</code>, <code>$2</code>, … insert captured groups and <code>$&amp;</code> the whole match.</p>
+
+<p class="notice error" id="error-msg" role="alert" hidden></p>
+
+<div class="history-head">
+  <h3>Result <span class="muted small" id="match-count" aria-live="polite" style="font-weight: 400"></span></h3>
+  <div class="row">
+    <button type="button" class="btn small" id="use-output">Use as input</button>
+    <button type="button" class="btn small" data-copy="#output">Copy</button>
+  </div>
+</div>
+<div class="output-box mt" id="output"></div>

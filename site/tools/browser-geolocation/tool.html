@@ -1,0 +1,15 @@
+<div id="supported" hidden>
+  <div class="row">
+    <button type="button" id="btn-update" class="btn primary">Read geolocation</button>
+    <label class="check"><input type="checkbox" id="high-accuracy"> High accuracy (GPS, slower)</label>
+  </div>
+  <p id="loading-info" class="notice mt" hidden>Loading… Your browser may ask for permission first.</p>
+  <p id="error-info" class="notice error mt" role="alert" hidden></p>
+  <div class="table-wrap mt">
+    <table id="table-output" class="table"></table>
+  </div>
+  <p id="map-link-wrap" hidden><a id="map-link" target="_blank" rel="noopener">Show on OpenStreetMap</a></p>
+</div>
+<div id="not-supported" hidden>
+  <p class="notice warn">Your browser doesn't support the geolocation feature.</p>
+</div>

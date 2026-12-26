@@ -1,0 +1,17 @@
+{
+  "title": "Word count",
+  "description": "Shows amongst other things how many words and characters a given text contains.",
+  "category": "text",
+  "keywords": [
+    "word",
+    "count",
+    "text",
+    "words",
+    "number",
+    "characters",
+    "chars",
+    "unique",
+    "sentences",
+    "paragraphs"
+  ]
+}

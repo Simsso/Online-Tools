@@ -1,0 +1,27 @@
+<p class="notice">Click on the light blue canvas to add points, or press and drag to add many. <kbd>Ctrl</kbd> + <kbd>Z</kbd> removes the last point. Coordinates are normalized to the range 0 to 1.</p>
+<div class="grid-3">
+  <div>
+    <h3>Canvas</h3>
+    <canvas id="previewCanvas" aria-label="Point canvas: click to add a point"></canvas>
+    <div class="row mt">
+      <button type="button" class="btn" id="btn-undo" disabled>Undo</button>
+      <button type="button" class="btn" id="btn-reset" disabled>Reset points</button>
+    </div>
+  </div>
+  <div>
+    <h3>Settings</h3>
+    <div class="stack">
+      <div class="input-group"><label class="addon" for="input-separator">Separator</label><input type="text" id="input-separator" value=";"></div>
+      <div class="input-group"><label class="addon" for="input-decimals">Decimals</label><input type="number" id="input-decimals" value="5" min="0" max="20"></div>
+      <div class="input-group"><label class="addon" for="input-id-offset">ID offset</label><input type="number" id="input-id-offset" value="0"></div>
+      <div class="input-group"><label class="addon" for="input-origin">Origin</label>
+        <select id="input-origin"><option value="top">Top left (y down)</option><option value="bottom">Bottom left (y up)</option></select></div>
+      <label class="check"><input type="checkbox" id="input-show-point-id" checked> Show point ID (1, 2, …)</label>
+      <label class="check"><input type="checkbox" id="input-in-parentheses" checked> Show point in parentheses</label>
+    </div>
+  </div>
+  <div>
+    <div class="history-head"><h3>Points <span class="count" id="point-count">(0)</span></h3><button type="button" class="btn small" data-copy="#output">Copy</button></div>
+    <div id="output" class="output-box mono" aria-live="polite"></div>
+  </div>
+</div>

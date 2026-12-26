@@ -1,0 +1,54 @@
+<p class="notice" id="info-output" aria-live="polite">Hit start to run the digit span test.</p>
+
+<div class="dst-stage">
+  <div id="sequence-preview" class="dst-preview" aria-live="off">&nbsp;</div>
+  <div class="dst-input">
+    <div class="progress" aria-hidden="true"><div id="primary-progress-bar"></div></div>
+    <input id="primary-input" type="text" inputmode="numeric" autocomplete="off" autocorrect="off" spellcheck="false"
+           aria-label="Type the digits" placeholder="Type the digits here" disabled>
+    <div id="entered-output" class="dst-entered mono" aria-live="polite"></div>
+    <div id="sequence-length" class="muted center">&nbsp;</div>
+  </div>
+  <div class="row dst-buttons">
+    <button id="primary-btn" type="button" class="btn primary large">Start</button>
+    <button id="repeat-btn" type="button" class="btn large" disabled title="Same length, new digits">Repeat</button>
+  </div>
+  <div class="muted small center" id="best-output"></div>
+</div>
+
+<h2>Settings</h2>
+<div class="grid-2">
+  <div class="field">
+    <label for="test-mode">Test mode</label>
+    <select id="test-mode">
+      <option value="forward" selected>Forward (default)</option>
+      <option value="reversed">Reversed</option>
+      <option value="ordered">Ordered</option>
+    </select>
+    <div class="hint">
+      Depending on the selected mode, the target order, i.e. the order in which the symbols must be entered, changes:
+      <ul>
+        <li><b>Forward (default)</b> requires the symbols to be entered in the order in which they were shown.</li>
+        <li><b>Reversed</b> is the opposite of forward, e.g. "1532" should be entered as "2351".</li>
+        <li><b>Ordered</b> is the numbers in ascending order, e.g. "1532" becomes "1235".</li>
+      </ul>
+    </div>
+  </div>
+  <div class="stack">
+    <label class="check"><input id="audio-enabled" type="checkbox" checked> Sound enabled</label>
+    <div class="field">
+      <label for="speed-millis">Speed (milliseconds per digit)</label>
+      <div class="input-group">
+        <input id="speed-millis" type="number" min="100" step="100" placeholder="1000" value="1000">
+        <span class="addon">ms</span>
+      </div>
+    </div>
+    <div class="field">
+      <label for="starting-length">Starting sequence length</label>
+      <div class="input-group">
+        <input id="starting-length" type="number" min="1" step="1" placeholder="4" value="4">
+        <span class="addon">symbols</span>
+      </div>
+    </div>
+  </div>
+</div>

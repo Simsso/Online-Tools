@@ -1,0 +1,19 @@
+{
+  "title": "TeX math to image conversion",
+  "description": "Converts TeX Math (e.g. \"f(x)=x^2\") to SVG, JPEG, BMP, and PNG images.",
+  "category": "text",
+  "keywords": [
+    "tex",
+    "math",
+    "mathjax",
+    "svg",
+    "jpeg",
+    "bmp",
+    "png",
+    "image",
+    "conversion"
+  ],
+  "vendor": [
+    "mathjax"
+  ]
+}

@@ -1,0 +1,8 @@
+.grid-3 { display: grid; gap: 8px 28px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.grid-3 h3 { margin-top: 0; }
+#previewCanvas {
+  display: block; width: 100%; max-width: 360px; aspect-ratio: 1;
+  border: 1px solid var(--border); border-radius: var(--radius-sm);
+  background: #eef; cursor: crosshair; touch-action: none;
+}
+#output { max-height: 360px; overflow: auto; font-size: .85rem; }

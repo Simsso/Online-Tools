@@ -1,0 +1,35 @@
+<div class="input-group" style="max-width: 420px">
+  <label class="addon" for="user-input">Press any key</label>
+  <input type="text" id="user-input" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Click here and press a key" autofocus>
+</div>
+
+<div class="key-display mt" aria-live="polite">
+  <div class="stat-grid">
+    <div class="stat"><div class="stat-label">KeyboardEvent.key</div><div class="stat-value mono key">–</div></div>
+    <div class="stat"><div class="stat-label">KeyboardEvent.keyCode</div><div class="stat-value mono key-code">–</div></div>
+    <div class="stat"><div class="stat-label">KeyboardEvent.code</div><div class="stat-value mono key-physical">–</div></div>
+    <div class="stat"><div class="stat-label">Location</div><div class="stat-value key-location">–</div></div>
+  </div>
+  <p>Modifiers: <span class="key-modifiers muted">none</span> &middot; Combination: <kbd class="key-combo">–</kbd></p>
+</div>
+
+<div id="recent-wrap" hidden>
+  <div class="history-head"><h3>Recent keys</h3><button type="button" class="btn small ghost" id="clear-recent">Clear</button></div>
+  <div class="table-wrap">
+    <table class="table">
+      <thead><tr><th>key</th><th>keyCode</th><th>code</th><th>Location</th><th>Modifiers</th></tr></thead>
+      <tbody id="recent"></tbody>
+    </table>
+  </div>
+</div>
+
+<hr>
+<p>The KeyboardEvent.key read-only property returns the value of a key or keys pressed by the user. Its value is determined as follows:</p>
+<ul>
+  <li>If the pressed key has a printed representation, the returned value is a non-empty Unicode character string containing the printable representation of the key.</li>
+  <li>If the pressed key is a control or special character, the returned value is one of the pre-defined key values.</li>
+  <li>If the KeyboardEvent represents the press of a dead key, the key value must be "Dead".</li>
+  <li>If more than one key is pressed and the combination includes a modifier that makes the resulting keystroke non printing, the returned value is the printable character. For example, if the combination were Control + a, the letter "a" is returned.</li>
+  <li>If the key cannot be identified, the returned value is "Unidentified".</li>
+</ul>
+<p><code>keyCode</code> is deprecated and implementation dependent; <code>code</code> identifies the physical key regardless of the keyboard layout. <a href="https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/key" target="_blank" rel="noopener">Example code</a></p>

@@ -1,0 +1,20 @@
+{
+  "title": "Binary to decimal conversion",
+  "description": "Converts a binary number into decimal format.",
+  "category": "numbers",
+  "keywords": [
+    "binary",
+    "bin",
+    "decimal",
+    "dec",
+    "conversion",
+    "number",
+    "system",
+    "value",
+    "to"
+  ],
+  "seeAlso": [
+    "decimal-to-binary-conversion",
+    "ieee-754-floating-point"
+  ]
+}

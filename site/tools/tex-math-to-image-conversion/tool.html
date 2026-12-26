@@ -1,0 +1,32 @@
+<div class="field">
+  <label for="math-input">TeX math</label>
+  <div class="row">
+    <input type="text" id="math-input" class="grow mono" spellcheck="false" autocomplete="off" autofocus placeholder="f(x) = x^2">
+    <button type="button" class="btn" id="sample-button">Show example</button>
+  </div>
+</div>
+
+<div class="row mt">
+  <div class="input-group" style="width: 190px">
+    <label class="addon" for="size-input">Font size</label>
+    <input type="number" id="size-input" min="8" max="400" step="1" value="40">
+    <span class="addon">px</span>
+  </div>
+  <label class="check">Color <input type="color" id="color-input" value="#000000"></label>
+</div>
+
+<p class="notice error" id="tex-error" role="alert" hidden></p>
+
+<h3>Preview</h3>
+<div class="tex-preview" id="preview" aria-live="polite"><span class="muted">Enter TeX math above.</span></div>
+<p class="hint" id="dimensions"></p>
+
+<h3>Download</h3>
+<div class="row">
+  <button type="button" class="btn primary download-btn" data-format="png" disabled>PNG</button>
+  <button type="button" class="btn primary download-btn" data-format="svg" disabled>SVG</button>
+  <button type="button" class="btn primary download-btn" data-format="jpg" disabled>JPEG</button>
+  <button type="button" class="btn primary download-btn" data-format="bmp" disabled>Bitmap</button>
+  <button type="button" class="btn" id="copy-svg" disabled>Copy SVG code</button>
+</div>
+<p class="hint">PNG and SVG have a transparent background, JPEG and Bitmap a white one. Everything is rendered in your browser with MathJax.</p>

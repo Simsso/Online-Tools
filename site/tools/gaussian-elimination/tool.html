@@ -1,0 +1,18 @@
+<p class="notice">Enter the augmented matrix of a linear system: one equation per line, values separated by spaces, the last value of each line being the right-hand side. For example <code>1 2 3</code> means 1·x₁ + 2·x₂ = 3. Fractions like <code>1/3</code> are allowed. <kbd>Ctrl</kbd> + <kbd>Enter</kbd> solves.</p>
+
+<textarea id="user-input" class="mono" rows="5" spellcheck="false" autofocus aria-label="Augmented matrix" placeholder="1 2 3&#10;4 5 6"></textarea>
+
+<div class="row mt">
+  <button type="button" class="btn primary" id="solve" disabled>Solve</button>
+  <button type="button" class="btn" id="fill-example">Show example</button>
+</div>
+
+<p class="notice error mt" id="error-msg" role="alert" hidden></p>
+
+<div id="output" hidden aria-live="polite">
+  <h2 id="solution-title">Solution</h2>
+  <p class="notice warn" id="solution-kind" hidden></p>
+  <ul class="solution-list" id="solution-values"></ul>
+  <h3>Reduced row echelon form</h3>
+  <div class="table-wrap"><table class="table matrix" id="solution"></table></div>
+</div>

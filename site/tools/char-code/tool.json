@@ -1,0 +1,20 @@
+{
+  "title": "Char code",
+  "description": "Shows the UTF-16 char code and Unicode code point of a given character.",
+  "category": "numbers",
+  "keywords": [
+    "char",
+    "code",
+    "utf-16",
+    "unicode",
+    "code point",
+    "encoding",
+    "charCodeAt()",
+    "codePointAt()"
+  ],
+  "info": "Unicode code points range from 0 to 1114111 (0x10FFFF). The first 128 Unicode code points are a direct match of the ASCII character encoding. Characters outside the Basic Multilingual Plane (e.g. most emoji) are stored in UTF-16 as two code units, a so-called surrogate pair.",
+  "readMore": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/charCodeAt",
+  "seeAlso": [
+    "key-code"
+  ]
+}

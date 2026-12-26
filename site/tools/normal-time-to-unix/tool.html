@@ -1,0 +1,30 @@
+<div class="row end">
+  <div class="field">
+    <label for="date-input">Date</label>
+    <input type="date" id="date-input" autofocus>
+  </div>
+  <div class="field">
+    <label for="time-input">Time</label>
+    <input type="time" id="time-input" step="1">
+  </div>
+  <div class="field">
+    <label for="tz-select">Time zone</label>
+    <select id="tz-select">
+      <option value="local">Local</option>
+      <option value="utc">UTC</option>
+    </select>
+  </div>
+  <button type="button" class="btn" id="now-btn">Now</button>
+  <button type="button" class="btn primary" id="add-to-history" disabled>+ History</button>
+</div>
+<p class="hint mt" id="tz-hint"></p>
+
+<p class="notice error" id="error-msg" hidden></p>
+
+<div class="row">
+  <div class="result" id="unix-output" aria-live="polite"></div>
+  <button type="button" class="btn small" data-copy="#unix-output" id="copy-unix">Copy</button>
+</div>
+<p class="muted" id="unix-details"></p>
+
+<div id="history"></div>

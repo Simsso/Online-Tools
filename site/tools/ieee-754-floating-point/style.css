@@ -1,0 +1,17 @@
+.bit-table { display: flex; flex-wrap: wrap; gap: 10px 6px; margin: 8px 0 12px; }
+.bit-table .byte { display: grid; gap: 2px; }
+.bit-table .bits { display: flex; gap: 1px; }
+.bit-table .byte-number { text-align: center; font-size: .72rem; color: var(--muted); border-top: 1px solid var(--border); padding-top: 1px; }
+.bit {
+  width: 19px; height: 28px; padding: 0; border: 0; border-radius: 3px; cursor: pointer;
+  font: 600 .95rem/28px var(--mono); color: #1b1f24; font-variant-numeric: tabular-nums;
+}
+.bit:hover { outline: 2px solid var(--brand); outline-offset: -2px; }
+.sign { background: #fbc9c6; }
+.exponent { background: #c4ecc6; }
+.mantissa { background: #cbd3fb; }
+.legend { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 8px; }
+.legend > span:not(.hint) { padding: 4px 10px; border-radius: 5px; color: #1b1f24; font-size: .9rem; }
+.decoded { display: grid; grid-template-columns: max-content 1fr; gap: 4px 14px; margin: 0 0 8px; font-size: .92rem; }
+.decoded dt { color: var(--muted); }
+.decoded dd { margin: 0; font-family: var(--mono); overflow-wrap: anywhere; }

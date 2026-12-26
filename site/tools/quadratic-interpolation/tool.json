@@ -1,0 +1,26 @@
+{
+  "title": "Quadratic interpolation",
+  "description": "Performs and visualizes a quadratic interpolation for a given set of points.",
+  "category": "math",
+  "keywords": [
+    "math",
+    "interpolation",
+    "quadratic",
+    "function",
+    "points",
+    "x",
+    "y"
+  ],
+  "info": "In the mathematical field of numerical analysis, interpolation is a method of constructing new data points within the range of a discrete set of known data points.",
+  "readMore": "https://en.wikipedia.org/wiki/Interpolation",
+  "seeAlso": [
+    "linear-interpolation",
+    "cubic-spline-interpolation",
+    "polynomial-interpolation"
+  ],
+  "vendor": [
+    "mathjax",
+    "jsxgraph",
+    "mathjs"
+  ]
+}

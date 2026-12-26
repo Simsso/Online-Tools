@@ -1,0 +1,18 @@
+<div class="field">
+  <label for="main-input">Markdown table</label>
+  <textarea id="main-input" class="mono" rows="7" spellcheck="false" autofocus placeholder="| Name | Value |&#10;| ---- | ----: |&#10;| a    | 1     |"></textarea>
+</div>
+<div class="row mt">
+  <button type="button" class="btn primary" id="convert-btn">Convert</button>
+  <button type="button" class="btn" id="sample-btn">Show example</button>
+</div>
+<p class="hint">Converts as you type. Outer pipes are optional, <code>\|</code> inserts a literal pipe, and <code>:---:</code> / <code>---:</code> in the separator line center or right-align a column.</p>
+
+<div class="history-head">
+  <h3>HTML code</h3>
+  <button type="button" class="btn small" data-copy="#html-output">Copy</button>
+</div>
+<textarea id="html-output" class="mono mt" rows="8" readonly spellcheck="false" aria-label="HTML code"></textarea>
+
+<h3>Preview</h3>
+<div class="table-wrap" id="render-output"><p class="muted">The rendered table appears here.</p></div>

@@ -1,0 +1,2 @@
+/* Large totals (e.g. 1,100,000.00) must fit the stat cards on phones. */
+#breakdown .stat-value { font-size: clamp(1.1rem, 0.9rem + 1.2vw, 1.6rem); overflow-wrap: anywhere; }

@@ -1,0 +1,16 @@
+<div class="field">
+  <label for="user-input">Text</label>
+  <textarea id="user-input" rows="9" autofocus placeholder="Type or paste your text here…"></textarea>
+</div>
+
+<div class="stat-grid" aria-live="polite">
+  <div class="stat"><div class="stat-value" id="output-words">0</div><div class="stat-label" data-label="word">words</div></div>
+  <div class="stat"><div class="stat-value" id="output-chars">0</div><div class="stat-label" data-label="character">characters</div></div>
+  <div class="stat"><div class="stat-value" id="output-chars-no-spaces">0</div><div class="stat-label">characters without spaces</div></div>
+  <div class="stat"><div class="stat-value" id="output-unique-words">0</div><div class="stat-label" data-label="unique word">unique words</div></div>
+  <div class="stat"><div class="stat-value" id="output-sentences">0</div><div class="stat-label" data-label="sentence">sentences</div></div>
+  <div class="stat"><div class="stat-value" id="output-paragraphs">0</div><div class="stat-label" data-label="paragraph">paragraphs</div></div>
+  <div class="stat"><div class="stat-value" id="output-reading-time">0 sec</div><div class="stat-label">reading time</div></div>
+</div>
+
+<p class="hint">Words are separated by any whitespace. Unique words ignore case and surrounding punctuation. Every non-empty line counts as a paragraph. Reading time assumes 238 words per minute.</p>

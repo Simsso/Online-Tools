@@ -1,0 +1,18 @@
+<div class="row">
+  <div class="input-group grow" style="max-width: 360px">
+    <label class="addon" for="hex-input">#</label>
+    <input type="text" id="hex-input" autocomplete="off" spellcheck="false" placeholder="3278B4 or 37B" autofocus>
+  </div>
+  <input type="color" id="hex-picker" aria-label="Pick a color" title="Pick a color">
+  <button type="button" class="btn primary" id="add-to-history" disabled>+ History</button>
+</div>
+
+<div class="row mt">
+  <span class="swatch" id="color-preview" style="width: 72px; height: 72px; border-radius: 10px"></span>
+  <div>
+    <div class="result" id="rgb-output" aria-live="polite"></div>
+    <button type="button" class="btn small" data-copy="#rgb-output" id="copy-rgb">Copy</button>
+  </div>
+</div>
+
+<div id="history"></div>

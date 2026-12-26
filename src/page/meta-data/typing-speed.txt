@@ -1,3 +1,0 @@
-Typing speed
-Determine how fast you can type a character sequence of choice.
-typing;speed;keyboard

@@ -1,0 +1,32 @@
+<div class="row">
+  <div class="input-group grow" style="max-width: 380px">
+    <label class="addon" for="unix-input">Unix timestamp</label>
+    <input type="text" id="unix-input" autocomplete="off" spellcheck="false" placeholder="e.g. 1700000000" autofocus>
+  </div>
+  <button type="button" class="btn" id="now-btn">Now</button>
+  <button type="button" class="btn primary" id="add-to-history" disabled>+ History</button>
+</div>
+
+<p class="notice warn mt" id="ms-hint" hidden>
+  This looks like a timestamp in <strong>milliseconds</strong>; it is currently read as seconds.
+  <button type="button" class="btn small" id="ms-convert">Read as milliseconds (÷ 1000)</button>
+</p>
+<p class="notice error mt" id="error-msg" hidden></p>
+
+<div class="row">
+  <div class="result" id="normal-output" aria-live="polite"></div>
+  <button type="button" class="btn small" data-copy="#normal-output" id="copy-normal">Copy</button>
+</div>
+
+<div class="table-wrap" id="details" hidden>
+  <table class="table">
+    <tbody>
+      <tr><th scope="row">Local time <span class="muted small" id="tz-name"></span></th><td id="out-local"></td></tr>
+      <tr><th scope="row">UTC</th><td id="out-utc"></td></tr>
+      <tr><th scope="row">ISO 8601</th><td class="mono" id="out-iso"></td></tr>
+      <tr><th scope="row">Relative</th><td id="out-relative"></td></tr>
+    </tbody>
+  </table>
+</div>
+
+<div id="history"></div>

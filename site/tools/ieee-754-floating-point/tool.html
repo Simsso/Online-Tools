@@ -1,0 +1,30 @@
+<div class="row end">
+  <div class="field grow" style="max-width: 360px">
+    <label for="input-float">Input number</label>
+    <input type="text" id="input-float" class="mono" inputmode="decimal" autocomplete="off" spellcheck="false" placeholder="e.g. 0.1, -6.5, 1e-40" autofocus>
+  </div>
+  <div class="field">
+    <label for="special-input-value">Value</label>
+    <select id="special-input-value">
+      <option value="number">Number</option>
+      <option value="positive-0">Positive zero</option>
+      <option value="negative-0">Negative zero</option>
+      <option value="positive-inf">Positive infinity</option>
+      <option value="negative-inf">Negative infinity</option>
+      <option value="nan" selected>Not a number (NaN)</option>
+    </select>
+  </div>
+</div>
+
+<div class="result mono" id="string-output" aria-live="polite"></div>
+<p class="hint" style="margin-top: -12px">JavaScript <code>toString()</code> of the value (a double)</p>
+
+<p class="legend"><span class="sign">Sign</span> <span class="exponent">Exponent</span> <span class="mantissa">Mantissa</span> <span class="hint">Click a bit to flip it.</span></p>
+
+<h3>Float representation (32 bit)</h3>
+<div class="bit-table" id="float-output" data-format="float"></div>
+<dl class="decoded" id="float-decoded"></dl>
+
+<h3>Double representation (64 bit)</h3>
+<div class="bit-table" id="double-output" data-format="double"></div>
+<dl class="decoded" id="double-decoded"></dl>

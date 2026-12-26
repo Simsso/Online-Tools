@@ -1,0 +1,27 @@
+<div class="field">
+  <label for="input-value">Value</label>
+  <textarea id="input-value" rows="3" spellcheck="false" placeholder="Text to hash (UTF-8)" autofocus></textarea>
+</div>
+
+<div class="row mt">
+  <label class="sr-only" for="input-algorithm">Algorithm</label>
+  <select id="input-algorithm"></select>
+  <button type="button" class="btn primary" id="calculate-hash">Hash</button>
+  <label class="check"><input type="checkbox" id="uppercase"> Uppercase</label>
+  <label class="check"><input type="checkbox" id="show-all"> Show all algorithms</label>
+</div>
+
+<p class="notice error mt" id="error-message" role="alert" hidden></p>
+
+<div class="row top mt" id="single-output">
+  <div class="result mono grow" id="hash-output" aria-live="polite" style="font-size: 1.15rem; font-weight: 500"></div>
+  <button type="button" class="btn small" data-copy="#hash-output">Copy</button>
+</div>
+
+<div class="table-wrap" id="all-output" hidden>
+  <table class="table full">
+    <thead><tr><th>Algorithm</th><th>Hash</th><th></th></tr></thead>
+    <tbody id="all-hashes"></tbody>
+  </table>
+</div>
+<p class="hint">Hashes update as you type. Nothing leaves your browser.</p>

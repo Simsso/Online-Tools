@@ -1,0 +1,20 @@
+<div class="field">
+  <label for="text-input">Text</label>
+  <textarea id="text-input" rows="5" autofocus placeholder="Type the text to translate…"></textarea>
+</div>
+
+<div class="history-head">
+  <h3>Morse code</h3>
+  <div class="row">
+    <button type="button" class="btn small" id="play-btn" disabled>▶ Play</button>
+    <div class="input-group" style="width: 150px">
+      <input type="number" id="wpm-input" min="5" max="40" step="1" value="20" aria-label="Playback speed in words per minute">
+      <span class="addon">WPM</span>
+    </div>
+    <button type="button" class="btn small" data-copy="#morse-output">Copy</button>
+  </div>
+</div>
+<div class="output-box mono mt" id="morse-output" aria-live="polite"></div>
+<p class="hint" id="unsupported" hidden></p>
+
+<p class="mt">Have Morse code to decode? Use the <a href="/morse-code-to-text">Morse code to text translator</a>.</p>

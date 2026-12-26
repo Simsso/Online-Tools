@@ -1,0 +1,27 @@
+{
+  "title": "Linear interpolation",
+  "description": "Performs and visualizes a linear interpolation for a given set of points.",
+  "category": "math",
+  "keywords": [
+    "math",
+    "interpolation",
+    "linear",
+    "function",
+    "graph",
+    "points",
+    "x",
+    "y"
+  ],
+  "info": "In mathematics, linear interpolation is a method of curve fitting using linear polynomials.",
+  "readMore": "https://en.wikipedia.org/wiki/Linear_interpolation",
+  "seeAlso": [
+    "quadratic-interpolation",
+    "cubic-spline-interpolation",
+    "polynomial-interpolation"
+  ],
+  "vendor": [
+    "mathjax",
+    "jsxgraph",
+    "mathjs"
+  ]
+}

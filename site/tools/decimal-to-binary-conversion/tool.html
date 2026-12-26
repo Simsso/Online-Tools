@@ -1,0 +1,17 @@
+<div class="row">
+  <div class="input-group grow" style="max-width: 460px">
+    <label class="addon" for="user-input-number">Decimal</label>
+    <input type="text" id="user-input-number" class="mono" inputmode="decimal" autocomplete="off" spellcheck="false" placeholder="e.g. 42" autofocus>
+  </div>
+  <button type="button" class="btn primary" id="add-to-history" disabled>+ History</button>
+</div>
+<p class="hint mt">Whole numbers of any size, negative numbers and fractions (<code>5.25</code>) are supported.</p>
+
+<div class="row">
+  <div class="result mono" id="binary-output" aria-live="polite"></div>
+  <button type="button" class="btn small" data-copy="#binary-output" id="copy-output" hidden>Copy</button>
+</div>
+<p class="hint" id="inexact-msg" hidden>The fraction does not terminate in binary; showing the first 64 bits after the point.</p>
+<p class="notice error" id="error-msg" hidden></p>
+
+<div id="history"></div>

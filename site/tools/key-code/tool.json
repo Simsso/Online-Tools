@@ -1,0 +1,19 @@
+{
+  "title": "Key code",
+  "description": "Shows the value of a key or keys pressed by the user and the implementation dependent key code.",
+  "category": "browser",
+  "keywords": [
+    "key",
+    "value",
+    "pressed",
+    "keyCode",
+    "code",
+    "keyboard",
+    "event"
+  ],
+  "info": "The KeyboardEvent.key read-only property returns the value of a key or keys pressed by the user.",
+  "readMore": "https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/key",
+  "seeAlso": [
+    "char-code"
+  ]
+}

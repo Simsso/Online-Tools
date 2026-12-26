@@ -1,0 +1,7 @@
+.counter { display: grid; justify-items: center; gap: 16px; padding: 8px 0 4px; }
+#counter-output {
+  font-size: clamp(5rem, 3rem + 12vw, 9rem); font-weight: 700; line-height: 1;
+  font-variant-numeric: tabular-nums; min-width: 2ch; text-align: center;
+}
+#increment-btn { font-size: 1.5rem; min-height: 72px; min-width: min(320px, 100%); }
+.counter .row { justify-content: center; }

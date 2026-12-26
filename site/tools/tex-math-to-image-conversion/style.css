@@ -1,0 +1,14 @@
+.tex-preview {
+  background: #fff;
+  color: #000;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 20px;
+  min-height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow-x: auto;
+}
+.tex-preview img { max-width: none; display: block; }
+.tex-preview .muted { color: #666; }

@@ -1,0 +1,24 @@
+<div class="row">
+  <div class="input-group grow" style="max-width: 420px">
+    <label class="addon" for="input-r">R</label>
+    <input type="number" id="input-r" min="0" max="255" step="1" inputmode="numeric" placeholder="0–255" autofocus>
+    <label class="addon" for="input-g">G</label>
+    <input type="number" id="input-g" min="0" max="255" step="1" inputmode="numeric" placeholder="0–255">
+    <label class="addon" for="input-b">B</label>
+    <input type="number" id="input-b" min="0" max="255" step="1" inputmode="numeric" placeholder="0–255">
+  </div>
+  <input type="color" id="rgb-picker" aria-label="Pick a color" title="Pick a color">
+  <button type="button" class="btn primary" id="add-to-history" disabled>+ History</button>
+</div>
+<p class="hint mt">Tip: paste a value like <code>rgb(50, 120, 180)</code> into any field to fill all three.</p>
+<p class="notice error" id="error-msg" hidden></p>
+
+<div class="row mt">
+  <span class="swatch" id="color-preview" style="width: 72px; height: 72px; border-radius: 10px"></span>
+  <div>
+    <div class="result" id="hex-output" aria-live="polite"></div>
+    <button type="button" class="btn small" data-copy="#hex-output" id="copy-hex">Copy</button>
+  </div>
+</div>
+
+<div id="history"></div>

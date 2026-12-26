@@ -1,0 +1,10 @@
+.dst-stage { display: grid; justify-items: center; gap: 14px; margin: 8px 0 4px; }
+.dst-preview {
+  font-size: clamp(3.5rem, 2rem + 8vw, 6rem); font-weight: 700; line-height: 1.1;
+  min-height: 1.2em; font-variant-numeric: tabular-nums; text-align: center;
+}
+.dst-input { display: grid; gap: 6px; width: min(340px, 100%); }
+.dst-input input { text-align: center; font-size: 1.3rem; letter-spacing: .1em; }
+.dst-entered { text-align: center; font-size: 1.3rem; letter-spacing: .25em; min-height: 1.6em; }
+.dst-buttons { justify-content: center; }
+.field .hint ul { margin: 6px 0 0; padding-left: 1.2em; }

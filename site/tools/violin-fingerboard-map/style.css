@@ -1,0 +1,17 @@
+.key-rows { display: grid; gap: 8px; }
+.key-row { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 8px; }
+@media (max-width: 720px) { .key-row { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.key-btn {
+  display: grid; gap: 2px; justify-items: center; padding: 6px 4px 4px; cursor: pointer;
+  background: #fff; color: #222; border: 1px solid var(--border); border-radius: var(--radius-sm);
+  font: inherit; font-size: .8rem; transition: border-color .15s, box-shadow .15s;
+}
+.key-btn img { width: 100%; height: auto; display: block; }
+.key-btn:hover { border-color: var(--brand); }
+.key-btn[aria-pressed="true"] { background: #e3f0fb; border-color: #3d8fd6; box-shadow: 0 0 0 2px #3d8fd6 inset; }
+.key-btn.equivalent { background: #eef6fd; border-color: #8cc0ea; }
+.key-btn .key-label { color: #555; line-height: 1.2; }
+.fingerboard-wrap { max-width: 440px; border: 1px solid var(--border); border-radius: var(--radius-sm); overflow: hidden; background: #fff; }
+#fbd { width: 100%; height: auto; display: block; }
+#fbd .oval-wrapper path { stroke: #bbb; stroke-width: 1px; transition: stroke-width .15s; }
+#fbd .oval-wrapper path.on { stroke: rgb(36, 36, 36); stroke-width: 8px; }

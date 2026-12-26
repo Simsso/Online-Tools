@@ -1,0 +1,27 @@
+{
+  "title": "Cubic spline interpolation",
+  "description": "Performs and visualizes a cubic spline interpolation for a given set of points.",
+  "category": "math",
+  "keywords": [
+    "math",
+    "interpolation",
+    "cubic",
+    "spline",
+    "function",
+    "points",
+    "x",
+    "y"
+  ],
+  "info": "Cubic spline interpolation is a mathematical method commonly used to construct new points within the boundaries of a set of known points. These new points are function values of an interpolation function (referred to as spline), which itself consists of multiple cubic piecewise polynomials.",
+  "readMore": "https://timodenk.com/blog/cubic-spline-interpolation/",
+  "seeAlso": [
+    "linear-interpolation",
+    "quadratic-interpolation",
+    "polynomial-interpolation"
+  ],
+  "vendor": [
+    "mathjax",
+    "jsxgraph",
+    "mathjs"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Search and replace",
+  "description": "Searches through a text and replaces all occurrences of a given substring.",
+  "category": "text",
+  "keywords": [
+    "search",
+    "replace",
+    "text",
+    "find",
+    "regex",
+    "regular expression"
+  ]
+}

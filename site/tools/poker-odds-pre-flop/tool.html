@@ -1,0 +1,30 @@
+<div class="row mb">
+  <button type="button" class="btn" id="random-btn">Random hands</button>
+  <button type="button" class="btn ghost" id="clear-btn">Clear</button>
+</div>
+
+<div class="hands">
+  <section class="hand-picker" id="starting-hand-1-picker" data-hand="0" aria-labelledby="hand-1-title">
+    <h3 id="hand-1-title">Starting hand 1 <span class="hand-summary" id="hand-1-summary"></span></h3>
+  </section>
+  <section class="hand-picker" id="starting-hand-2-picker" data-hand="1" aria-labelledby="hand-2-title">
+    <h3 id="hand-2-title">Starting hand 2 <span class="hand-summary" id="hand-2-summary"></span></h3>
+  </section>
+</div>
+
+<h3>Odds</h3>
+<p id="hint-msg" class="notice">Pick both cards of both hands to see the odds.</p>
+<p id="invalid-msg" class="notice error" hidden>The hand selection is invalid. All cards must differ.</p>
+<p id="error-msg" class="notice error" hidden>The odds could not be computed: your browser could not start the simulation (it needs module web workers). Please try an up-to-date browser.</p>
+<div id="odds" hidden aria-live="polite">
+  <div class="odds-bar" aria-hidden="true"><div id="bar-win"></div><div id="bar-split"></div><div id="bar-loss"></div></div>
+  <table class="table odds-table">
+    <tbody>
+      <tr><th scope="row"><span class="dot win"></span>Hand 1 wins</th><td id="out-win"></td></tr>
+      <tr><th scope="row"><span class="dot split"></span>Split</th><td id="out-split"></td></tr>
+      <tr><th scope="row"><span class="dot loss"></span>Hand 2 wins</th><td id="out-loss"></td></tr>
+    </tbody>
+  </table>
+  <p class="muted small" id="out-meta"></p>
+  <button type="button" class="btn small" id="exact-btn" hidden>Compute exact odds (all 1,712,304 boards)</button>
+</div>

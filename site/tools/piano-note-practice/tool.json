@@ -1,0 +1,17 @@
+{
+  "title": "Piano note practice",
+  "description": "Shows piano notes and asks the user to name them.",
+  "category": "music",
+  "keywords": [
+    "piano",
+    "notes",
+    "music",
+    "practice",
+    "test"
+  ],
+  "info": "In music, a note is the pitch and duration of a sound, and also its representation in musical notation (♪, ♩). A note can also represent a pitch class. Notes are the building blocks of much written music.",
+  "readMore": "https://en.wikipedia.org/wiki/Musical_note",
+  "seeAlso": [
+    "violin-fingerboard-map"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Poker odds pre-flop heads-up",
+  "description": "Estimates the odds for any pre-flop heads-up situation in Texas Hold'em poker.",
+  "category": "games",
+  "keywords": [
+    "poker",
+    "texas hold'em",
+    "heads-up",
+    "pre-flop",
+    "odds",
+    "probabilities",
+    "monte carlo"
+  ],
+  "info": "A Texas Hold'em poker deck contains 52 different cards, in a heads-up game two players are playing against each other. Both of them get two cards dealt pre-flop face down. There are 1326 different possible pairs of cards that players can get -- the best one being two Aces. This tool estimates the odds by simulating a large number of random boards (Monte Carlo method) directly in your browser.",
+  "readMore": "https://timodenk.com/blog/poker-odds-heads-up-pre-flop/"
+}
