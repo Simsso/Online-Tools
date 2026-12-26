@@ -129,7 +129,7 @@ async function toolPage(t) {
   }
   const shared = await sharedImports(dir);
   const link = (path) => `<a href="${SITE.repo}/tree/${SITE.branch}/${path}" target="_blank" rel="noopener"><code>${path}</code></a>`;
-  meta.push(`<div><h2>Source code</h2><p>Everything specific to this tool lives in ${link(`site/tools/${t.slug}`)}${shared.length ? `; it also uses the shared ${shared.map((p) => link(`site${p}`)).join(', ')}` : ''}.</p></div>`);
+  meta.push(`<div><h2>Source code</h2><p>${link(`site/tools/${t.slug}`)}${shared.length ? `<br>Shared modules: ${shared.map((p) => link(`site${p}`)).join(', ')}` : ''}</p></div>`);
 
   const body = `<nav class="crumbs" aria-label="Breadcrumb"><a href="/">All tools</a><span aria-hidden="true">›</span><span>${esc(categoryName(t.category))}</span></nav>
 <h1>${esc(t.title)}</h1>
