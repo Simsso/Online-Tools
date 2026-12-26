@@ -1,0 +1,41 @@
+.rt-pad {
+  display: grid; place-content: center; justify-items: center; gap: 4px;
+  min-height: 260px; padding: 20px; margin-bottom: 14px;
+  border-radius: var(--radius); border: 1px solid transparent;
+  background: var(--brand); color: #fff;
+  cursor: pointer; user-select: none; -webkit-user-select: none;
+  touch-action: manipulation; -webkit-tap-highlight-color: transparent;
+  text-align: center;
+}
+.rt-pad:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+.rt-icon { font-size: 2rem; line-height: 1; min-height: 1em; }
+.rt-big { font-size: clamp(2.2rem, 1.4rem + 4vw, 3.6rem); font-weight: 700; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.rt-small { font-size: 1rem; opacity: .9; min-height: 1.4em; }
+
+/* strong, saturated backgrounds with white text read well in light and dark mode;
+   each state also has its own icon and word, so color is never the only signal */
+.rt-pad[data-state="waiting"] { background: #c0262d; }
+.rt-pad[data-state="go"] { background: #14843b; }
+.rt-pad[data-state="early"] { background: #a85a00; }
+.rt-pad[data-state="result"], .rt-pad[data-state="done"] { background: var(--surface-2); color: var(--text); border-color: var(--border); }
+.rt-pad[data-cue="audio"][data-state="waiting"] { background: #3a4350; } /* sound mode: nothing visual to react to */
+
+.rt-trials { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; padding: 0; margin: 0 0 6px; }
+.rt-trials li {
+  min-width: 3.2em; padding: 4px 8px; text-align: center; border-radius: var(--radius-sm);
+  border: 1px solid var(--border); background: var(--surface); font-variant-numeric: tabular-nums; font-weight: 600;
+}
+.rt-trials li.pending { color: var(--muted); font-weight: 400; border-style: dashed; }
+
+.rt-stats .rt-main .stat-value { color: var(--brand); }
+.rt-chart svg { width: 100%; max-width: 560px; height: auto; display: block; }
+.rt-chart .grid { stroke: var(--border); stroke-width: 1; }
+.rt-chart .axis { fill: var(--muted); font-size: 11px; }
+.rt-chart .val { fill: var(--text); font-size: 11px; font-weight: 600; }
+.rt-chart .val.in { fill: #fff; }
+.rt-chart .bar { fill: #2f74c0; } /* fixed so the white labels stay readable in dark mode */
+.rt-chart .bar.best { fill: #14843b; }
+.rt-chart .bar.worst { fill: #c0262d; }
+.rt-chart .avg { stroke: var(--text); stroke-width: 1.5; stroke-dasharray: 5 4; }
+
+.rt-bests { align-items: baseline; gap: 14px; margin: 14px 0 6px; }

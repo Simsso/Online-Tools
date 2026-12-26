@@ -1,0 +1,15 @@
+.codec-controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 14px; }
+.codec-mode { margin: 0; }
+.codec-mode select { min-width: 12em; }
+.codec-panes { display: grid; gap: 8px; }
+.codec-panes .field { margin: 0; }
+.codec-panes textarea { font-family: var(--mono); font-size: .9rem; min-height: 9em; resize: vertical; }
+.codec-panes #output { background: var(--surface-2); }
+.pane-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.pane-actions { margin-top: 6px; gap: 8px; align-items: center; }
+.swap-wrap { display: flex; justify-content: center; }
+.file-btn { cursor: pointer; }
+.file-btn:focus-within { outline: 2px solid var(--brand); outline-offset: 2px; }
+#detect-msg { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 8px 0 0; padding: 8px 12px; }
+#detect-msg[hidden] { display: none; }
+#error-msg, #warn-msg { margin-top: 14px; }

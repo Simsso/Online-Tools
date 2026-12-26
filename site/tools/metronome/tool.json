@@ -1,0 +1,8 @@
+{
+  "title": "Metronome",
+  "description": "An accurate metronome with tap tempo, time signatures, subdivisions and accents.",
+  "category": "music",
+  "keywords": ["metronome", "bpm", "tempo", "tap tempo", "beat", "time signature", "practice", "music", "click"],
+  "info": "The clicks are scheduled ahead of time on the audio clock of the Web Audio API, so the timing stays steady even if the browser is busy. Click a beat to cycle it between accented, normal and muted. Press Space to start or stop. The URL contains the current settings, so you can bookmark or share a setup.",
+  "seeAlso": ["piano-note-practice", "violin-fingerboard-map", "typing-speed"]
+}

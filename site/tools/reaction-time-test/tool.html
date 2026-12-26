@@ -1,0 +1,45 @@
+<div id="rt-pad" class="rt-pad" data-state="idle" role="button" tabindex="0" aria-describedby="rt-hint">
+  <span class="rt-icon" id="rt-icon" aria-hidden="true">▶</span>
+  <span class="rt-big" id="rt-big">Start</span>
+  <span class="rt-small" id="rt-small">click, tap or press Space</span>
+</div>
+<p class="sr-only" id="rt-hint">Wait for the signal, then react as fast as you can.</p>
+<p class="sr-only" id="rt-live" aria-live="polite"></p>
+
+<ol class="rt-trials" id="rt-trials" aria-label="Trials"></ol>
+
+<section id="rt-summary" hidden aria-live="polite">
+  <div class="stat-grid rt-stats">
+    <div class="stat rt-main"><div class="stat-value" id="out-mean"></div><div class="stat-label">average</div></div>
+    <div class="stat"><div class="stat-value" id="out-median"></div><div class="stat-label">median</div></div>
+    <div class="stat"><div class="stat-value" id="out-best"></div><div class="stat-label">best</div></div>
+    <div class="stat"><div class="stat-value" id="out-worst"></div><div class="stat-label">worst</div></div>
+    <div class="stat"><div class="stat-value" id="out-sd"></div><div class="stat-label">std. deviation</div></div>
+  </div>
+  <div class="rt-chart" id="rt-chart"></div>
+</section>
+
+<div class="row rt-bests">
+  <span class="muted">Personal best</span>
+  <span><strong id="best-average">–</strong> <span class="muted small">avg</span></span>
+  <span><strong id="best-single">–</strong> <span class="muted small">single</span></span>
+  <button type="button" class="btn ghost small" id="reset-bests">Reset</button>
+</div>
+
+<h3>Settings</h3>
+<div class="grid-2">
+  <div class="field">
+    <label for="trials">Trials per round</label>
+    <div class="input-group">
+      <input type="number" id="trials" min="1" max="50" step="1" value="5">
+      <span class="addon">trials</span>
+    </div>
+  </div>
+  <div class="field">
+    <span class="label" id="cue-label">Signal</span>
+    <div class="btn-group" role="group" aria-labelledby="cue-label">
+      <button type="button" class="btn" data-cue="visual" aria-pressed="true">Color</button>
+      <button type="button" class="btn" data-cue="audio" aria-pressed="false">Sound</button>
+    </div>
+  </div>
+</div>

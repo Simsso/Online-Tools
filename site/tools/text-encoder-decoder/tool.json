@@ -1,0 +1,27 @@
+{
+  "title": "Base64, URL & HTML entity encoder/decoder",
+  "description": "Encodes and decodes text as Base64, Base64URL, URL (percent) encoding, HTML entities or hex, with full Unicode support.",
+  "category": "text",
+  "keywords": [
+    "base64",
+    "base64url",
+    "url encode",
+    "url decode",
+    "percent encoding",
+    "html entities",
+    "escape",
+    "unescape",
+    "hex",
+    "utf-8",
+    "data url",
+    "encoder",
+    "decoder"
+  ],
+  "info": "All encodings work on the UTF-8 bytes of the text, so accents, emoji and other non-ASCII characters round-trip correctly. <b>Base64URL</b> replaces <code>+</code> and <code>/</code> by <code>-</code> and <code>_</code> and drops the padding (used in JWTs and URLs). <b>URL component</b> encoding (<code>encodeURIComponent</code>) escapes everything except letters, digits and <code>-_.!~*'()</code>; <b>full URL</b> encoding (<code>encodeURI</code>) keeps the characters that structure a URL, such as <code>/?#&amp;=</code>. <b>Form</b> encoding is URL component encoding with <code>+</code> for spaces, as in submitted HTML forms. Files can be converted to Base64 (or a data URL) and Base64 back into a downloadable file; nothing leaves your browser.",
+  "readMore": "https://developer.mozilla.org/en-US/docs/Glossary/Base64",
+  "seeAlso": [
+    "char-code",
+    "hash-function",
+    "search-and-replace"
+  ]
+}

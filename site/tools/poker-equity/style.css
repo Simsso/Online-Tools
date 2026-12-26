@@ -1,0 +1,71 @@
+:root { --suit-red: #c8102e; }
+@media (prefers-color-scheme: dark) { :root { --suit-red: #ff6b6b; } }
+.red { color: var(--suit-red); }
+
+.players { display: grid; gap: 10px; margin-bottom: 14px; }
+.player { border: 1px solid var(--border); border-left: 4px solid var(--pc); border-radius: var(--radius-sm); padding: 10px 12px 8px; background: var(--surface); }
+.p-head { display: grid; grid-template-columns: 6.5em auto 1fr auto auto; gap: 8px 14px; align-items: center; }
+.p-label { font-weight: 600; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+.p-dot { width: .7em; height: .7em; border-radius: 50%; background: var(--pc); }
+.p-input { min-width: 0; }
+.range-line { display: flex; gap: 6px; }
+.range-input { flex: 1; min-width: 0; font-family: var(--mono, ui-monospace, monospace); }
+.range-input[aria-invalid="true"] { border-color: #d13b2f; }
+.range-info { display: block; margin-top: 3px; }
+.p-result { display: grid; justify-items: end; text-align: right; min-width: 9em; }
+.p-equity { font-size: 1.35rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.p-result .small { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.remove { min-height: 32px; padding: 0 10px; font-size: 1.2rem; line-height: 1; }
+.equity-bar { height: 6px; background: var(--surface-2); border-radius: 2px; overflow: hidden; margin-top: 8px; }
+.equity-bar > div { height: 100%; background: var(--pc); transition: width .25s; }
+
+.slots { display: flex; gap: 6px; flex-wrap: wrap; }
+.slot {
+  width: 2.6em; height: 3.4em; display: inline-grid; place-items: center; padding: 0;
+  border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--surface);
+  font-size: 1.05rem; font-weight: 700; cursor: pointer; color: var(--text);
+}
+.slot.red { color: var(--suit-red); }
+.slot.empty { color: var(--muted); background: var(--surface-2); border-style: dashed; font-weight: 500; }
+.slot[aria-pressed="true"] { border-color: var(--brand); box-shadow: 0 0 0 2px color-mix(in srgb, var(--brand) 45%, transparent); }
+.board-row { display: grid; grid-template-columns: 6.5em 1fr; gap: 8px 14px; align-items: center; margin-bottom: 14px; }
+.board-row .slot:nth-child(3) { margin-right: 10px; }
+.board-row .slot:nth-child(4) { margin-right: 10px; }
+
+.deck + .hint { margin-top: 8px; }
+.deck { display: grid; grid-template-columns: repeat(13, minmax(0, 1fr)); gap: 3px; max-width: 640px; }
+.deck-card {
+  display: grid; justify-items: center; gap: 0; padding: 3px 0; min-width: 0;
+  border: 1px solid var(--border); border-radius: 3px; background: var(--surface); color: var(--text);
+  font-size: .85rem; font-weight: 600; line-height: 1.15; cursor: pointer;
+}
+.deck-card.red { color: var(--suit-red); }
+.deck-card .suit { font-size: 1rem; }
+.deck-card:hover:not(:disabled) { border-color: var(--brand); }
+.deck-card:disabled { opacity: .22; cursor: default; background: var(--surface-2); }
+.deck-card[aria-pressed="true"] { background: var(--brand); color: #fff; border-color: var(--brand); }
+
+.range-grid { display: grid; grid-template-columns: repeat(13, minmax(0, 1fr)); gap: 2px; margin-top: 10px; max-width: 560px; touch-action: none; user-select: none; }
+.range-grid .cell {
+  padding: 0; aspect-ratio: 1.25; min-width: 0; border: 0; border-radius: 2px; cursor: pointer;
+  font-size: .68rem; font-weight: 600; color: var(--muted); background: var(--surface-2);
+}
+.range-grid .cell.pair { background: color-mix(in srgb, var(--surface-2) 80%, var(--text) 8%); }
+.range-grid .cell[aria-pressed="true"] { background: var(--pc); color: #fff; }
+
+.cat-table th.num, .cat-table td.num { text-align: right; font-variant-numeric: tabular-nums; }
+
+@media (max-width: 700px) {
+  .p-head { grid-template-columns: auto 1fr auto; }
+  .p-label { grid-row: 1; grid-column: 1; }
+  .p-result { grid-row: 1; grid-column: 2; min-width: 0; }
+  .remove { grid-row: 1; grid-column: 3; }
+  .p-head > .btn-group { grid-row: 2; grid-column: 1 / -1; }
+  .p-input { grid-row: 3; grid-column: 1 / -1; }
+  .p-result .small { font-size: .78rem; }
+  .board-row { grid-template-columns: 1fr; }
+  .slot { width: 2.4em; height: 3.1em; }
+  .deck-card { font-size: .72rem; padding: 4px 0; }
+  .deck-card .suit { font-size: .85rem; }
+  .range-grid .cell { font-size: .52rem; }
+}

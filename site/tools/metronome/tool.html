@@ -1,0 +1,42 @@
+<div class="met">
+  <div class="met-tempo" aria-live="polite">
+    <span class="met-bpm" id="bpm-display">100</span><span class="met-unit">BPM</span>
+    <div class="met-marking muted" id="marking">Andante</div>
+  </div>
+
+  <div class="met-beats" id="beats" role="group" aria-label="Beats of the bar: click a beat to cycle accented, normal and muted"></div>
+
+  <div class="met-slider-row">
+    <button type="button" class="btn" id="bpm-down" aria-label="Slower (−1 BPM)" title="Slower">−</button>
+    <input type="range" id="bpm-slider" min="20" max="300" step="1" value="100" aria-label="Tempo in BPM">
+    <button type="button" class="btn" id="bpm-up" aria-label="Faster (+1 BPM)" title="Faster">+</button>
+  </div>
+
+  <div class="met-buttons row center">
+    <button type="button" class="btn primary large" id="start-btn" aria-pressed="false">Start</button>
+    <button type="button" class="btn large" id="tap-btn">Tap tempo</button>
+  </div>
+  <p class="muted small center met-hint" id="tap-hint">Space starts and stops. Tap the button in time to set the tempo.</p>
+
+  <div class="met-settings">
+    <label class="field">
+      <span>Tempo</span>
+      <span class="input-group">
+        <input type="number" id="bpm-input" min="20" max="300" step="1" value="100" inputmode="numeric">
+        <span class="addon">BPM</span>
+      </span>
+    </label>
+    <label class="field">
+      <span>Time signature</span>
+      <select id="sig-select"></select>
+    </label>
+    <label class="field" id="custom-field" hidden>
+      <span>Beats per bar</span>
+      <input type="number" id="custom-beats" min="1" max="16" step="1" value="4" inputmode="numeric">
+    </label>
+    <label class="field">
+      <span>Subdivision</span>
+      <select id="sub-select"></select>
+    </label>
+  </div>
+</div>

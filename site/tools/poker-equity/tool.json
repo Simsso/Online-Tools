@@ -1,0 +1,20 @@
+{
+  "title": "Poker equity calculator",
+  "description": "Computes the equity of up to nine Texas Hold'em hands or hand ranges on any board.",
+  "category": "games",
+  "keywords": [
+    "poker",
+    "texas hold'em",
+    "equity",
+    "hand range",
+    "flop",
+    "turn",
+    "river",
+    "odds",
+    "monte carlo"
+  ],
+  "info": "Equity is the share of the pot a hand wins on average if all remaining cards are dealt: wins count fully, split pots count by their share. Each player either has known cards (empty slots are dealt at random) or a hand range in the usual notation, for example <code>QQ+, AKs, A5s-A2s, KQo</code>. Small situations are enumerated exactly; larger ones are estimated by simulating up to two million random deals (Monte Carlo method), after which an exact computation can be started where it is feasible. Everything runs in your browser.",
+  "seeAlso": [
+    "poker-odds-pre-flop"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Reaction time test",
+  "description": "Measure how fast you react to a color change or a sound.",
+  "category": "games",
+  "keywords": [
+    "reaction time",
+    "reflexes",
+    "speed test",
+    "psychology",
+    "auditory reaction"
+  ],
+  "info": "Wait for the area to turn green, then click, tap or press Space as fast as you can. Clicking too early doesn't count. The time is taken from the moment the green frame is drawn to the moment your input arrives, so the display and input lag of your device are included; typical visual reaction times are around 200–250 ms. In sound mode a beep replaces the color change; auditory reactions are usually a bit faster.",
+  "readMore": "https://en.wikipedia.org/wiki/Mental_chronometry",
+  "seeAlso": [
+    "digit-span-test",
+    "typing-speed"
+  ]
+}

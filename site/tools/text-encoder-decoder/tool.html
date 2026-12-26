@@ -1,0 +1,51 @@
+<div class="codec-controls">
+  <div class="btn-group" role="group" aria-label="Direction">
+    <button type="button" class="btn" id="dir-encode" data-dir="encode" aria-pressed="true">Encode</button>
+    <button type="button" class="btn" id="dir-decode" data-dir="decode" aria-pressed="false">Decode</button>
+  </div>
+  <div class="field codec-mode">
+    <label for="mode" class="sr-only">Encoding</label>
+    <select id="mode" aria-label="Encoding"></select>
+  </div>
+  <div class="field codec-mode" id="html-scope-field" hidden>
+    <select id="html-scope" aria-label="Characters to escape">
+      <option value="special">Only &amp; &lt; &gt; " '</option>
+      <option value="all">Also all non-ASCII</option>
+    </select>
+  </div>
+</div>
+
+<div class="codec-panes">
+  <div class="field">
+    <div class="pane-head">
+      <label for="input" id="input-label">Text</label>
+      <span class="muted small" id="input-stats"></span>
+    </div>
+    <textarea id="input" rows="8" spellcheck="false" autocomplete="off" autofocus placeholder="Type or paste text…"></textarea>
+    <div class="row pane-actions">
+      <label class="btn small file-btn" id="file-label" hidden>Encode a file…<input type="file" id="file-input" class="sr-only"></label>
+      <label class="check small" id="data-url-label" hidden><input type="checkbox" id="data-url"> As data URL</label>
+      <button type="button" class="btn small ghost" id="clear-btn">Clear</button>
+    </div>
+    <p class="notice" id="detect-msg" hidden><span id="detect-text"></span> <button type="button" class="btn small" id="detect-btn"></button></p>
+  </div>
+
+  <div class="swap-wrap">
+    <button type="button" class="btn small" id="swap-btn" title="Use the output as input and switch direction" aria-label="Swap: use the output as input and switch direction">⇅ Swap</button>
+  </div>
+
+  <div class="field">
+    <div class="pane-head">
+      <label for="output" id="output-label">Base64</label>
+      <span class="muted small" id="output-stats" aria-live="polite"></span>
+    </div>
+    <textarea id="output" rows="8" readonly spellcheck="false"></textarea>
+    <div class="row pane-actions">
+      <button type="button" class="btn small" data-copy="#output">Copy</button>
+      <button type="button" class="btn small" id="download-btn" hidden>Download as file</button>
+    </div>
+  </div>
+</div>
+
+<p class="notice error" id="error-msg" role="alert" hidden></p>
+<p class="notice warn" id="warn-msg" hidden></p>

@@ -1,0 +1,24 @@
+<div class="row mb">
+  <button type="button" class="btn" id="add-player">Add player</button>
+  <button type="button" class="btn" id="random-btn">Random hands</button>
+  <button type="button" class="btn ghost" id="clear-btn">Clear</button>
+</div>
+
+<div id="players" class="players"></div>
+
+<div class="board-row">
+  <span class="p-label">Board</span>
+  <div class="slots" id="board" role="group" aria-label="Board cards"></div>
+</div>
+
+<div class="deck" id="deck" role="group" aria-label="Deck: assigns a card to the selected slot"></div>
+<p class="hint small">Select a slot, then pick a card from the deck or type it (e.g. <kbd>A</kbd> <kbd>s</kbd>). Empty slots are dealt at random. Use <em>Range</em> for hand ranges like <code>QQ+, AKs, A5s-A2s</code>.</p>
+
+<p id="error-msg" class="notice error" hidden></p>
+<p class="muted small" id="out-meta" aria-live="polite"></p>
+<button type="button" class="btn small" id="exact-btn" hidden>Compute exact equity</button>
+
+<details class="mt" id="cats" hidden>
+  <summary>Hand categories at showdown</summary>
+  <div class="table-wrap"><table class="table cat-table" id="cat-table"></table></div>
+</details>

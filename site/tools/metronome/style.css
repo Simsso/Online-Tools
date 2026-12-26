@@ -1,0 +1,32 @@
+.met { display: grid; gap: 18px; }
+.met-tempo { text-align: center; }
+.met-bpm { font-size: clamp(3.5rem, 2rem + 8vw, 5.5rem); font-weight: 700; line-height: 1; font-variant-numeric: tabular-nums; }
+.met-unit { margin-left: 8px; font-size: 1.1rem; color: var(--muted); font-weight: 600; }
+.met-marking { margin-top: 4px; font-style: italic; }
+
+.met-beats { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.met-beat {
+  position: relative; width: 44px; height: 44px; padding: 0; border-radius: var(--radius-sm);
+  border: 1px solid var(--border); background: var(--surface); color: var(--muted);
+  font: inherit; font-weight: 600; cursor: pointer; transition: background .06s, transform .06s;
+}
+.met-beat::after { /* accent level bar */
+  content: ""; position: absolute; left: 8px; right: 8px; bottom: 6px; height: 4px; border-radius: 2px; background: var(--border);
+}
+.met-beat[data-level="2"]::after { background: var(--brand); height: 6px; }
+.met-beat[data-level="1"]::after { background: var(--muted); }
+.met-beat[data-level="0"] { opacity: .45; }
+.met-beat[data-level="0"]::after { background: transparent; }
+.met-beat.active { background: var(--brand); color: #fff; border-color: var(--brand); transform: scale(1.08); }
+.met-beat.active::after { background: rgba(255, 255, 255, .85); }
+.met-beat.active.sub { background: color-mix(in srgb, var(--brand) 35%, var(--surface)); color: var(--text); transform: none; }
+
+.met-slider-row { display: flex; align-items: center; gap: 10px; max-width: 560px; width: 100%; margin: 0 auto; }
+.met-slider-row input[type="range"] { flex: 1; min-width: 0; accent-color: var(--brand); }
+.met-slider-row .btn { min-width: 44px; font-size: 1.3rem; padding: 0; }
+.met-buttons .btn { min-width: 140px; }
+.met-hint { margin: -6px 0 0; }
+.met-settings { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px 16px; }
+#tap-btn.flash { animation: met-flash .15s; }
+@keyframes met-flash { from { background: color-mix(in srgb, var(--brand) 25%, var(--surface)); } }
+.met-buttons { justify-content: center; }
