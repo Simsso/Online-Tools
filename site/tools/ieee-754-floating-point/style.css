@@ -11,7 +11,7 @@
 .exponent { background: #c4ecc6; }
 .mantissa { background: #cbd3fb; }
 .legend { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 8px; }
-.legend > span:not(.hint) { padding: 4px 10px; border-radius: 5px; color: #1b1f24; font-size: .9rem; }
+.legend > span:not(.hint) { padding: 4px 10px; border-radius: 3px; color: #1b1f24; font-size: .9rem; }
 .decoded { display: grid; grid-template-columns: max-content 1fr; gap: 4px 14px; margin: 0 0 8px; font-size: .92rem; }
 .decoded dt { color: var(--muted); }
 .decoded dd { margin: 0; font-family: var(--mono); overflow-wrap: anywhere; }

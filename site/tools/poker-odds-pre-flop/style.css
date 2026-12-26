@@ -11,7 +11,7 @@
 .card-pick .btn-group { display: grid; gap: 4px; }
 .card-pick .btn-group:first-child { grid-template-columns: repeat(13, minmax(0, 1fr)); }
 .card-pick .btn-group:last-child { grid-template-columns: repeat(4, minmax(0, 3.2em)); }
-.card-pick .btn-group > .btn { border-radius: 6px; margin: 0; padding: 0; min-width: 0; min-height: 36px; }
+.card-pick .btn-group > .btn { border-radius: 3px; margin: 0; padding: 0; min-width: 0; min-height: 36px; }
 .card-pick .btn[data-suit] { font-size: 1.3rem; line-height: 1; }
 @media (max-width: 560px) {
   .card-row { grid-template-columns: 1fr; gap: 4px; }
@@ -23,7 +23,7 @@
 .hand-picker .btn:disabled { opacity: .22; background: var(--surface-2); }
 .hand-picker .btn.conflict { border-color: #d13b2f; box-shadow: 0 0 0 2px color-mix(in srgb, #d13b2f 35%, transparent); }
 
-.odds-bar { display: flex; height: 14px; border-radius: 999px; overflow: hidden; background: var(--surface-2); margin: 8px 0 4px; max-width: 520px; }
+.odds-bar { display: flex; height: 14px; border-radius: 3px; overflow: hidden; background: var(--surface-2); margin: 8px 0 4px; max-width: 520px; }
 .odds-bar > div { transition: width .25s; }
 #bar-win, .dot.win { background: #2f9e5b; }
 #bar-split, .dot.split { background: #9aa4b1; }

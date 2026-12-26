@@ -14,7 +14,7 @@
 .dst-compare-label { font-size: .85rem; opacity: .8; }
 .dst-tiles { display: flex; flex-wrap: wrap; gap: 4px; }
 .dst-tile {
-  display: inline-grid; place-items: center; min-width: 1.9em; height: 1.9em; border-radius: 6px;
+  display: inline-grid; place-items: center; min-width: 1.9em; height: 1.9em; border-radius: 3px;
   background: var(--surface); color: var(--text); border: 1px solid var(--border);
   font-weight: 600; font-variant-numeric: tabular-nums;
 }
