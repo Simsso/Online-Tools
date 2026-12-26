@@ -1,4 +1,4 @@
-import { $, store } from '../../assets/js/ui.js';
+import { $, el, store } from '../../assets/js/ui.js';
 import { DigitSpanTest, DIGITS, formatSequence, targetSequence } from './logic.js';
 
 const info = $('#info-output');
@@ -40,7 +40,9 @@ function showBest() {
   const best = store.get(bestKey(), 0);
   bestOut.textContent = best ? `Your best (${modeSelect.selectedOptions[0].textContent}): ${best} digits` : '';
 }
+let roundSuccesses = 0; // longest sequence completed since the last (re)start
 function recordSuccess(length) {
+  roundSuccesses = Math.max(roundSuccesses, length);
   if (length > store.get(bestKey(), 0)) store.set(bestKey(), length);
   showBest();
 }
@@ -123,17 +125,29 @@ function sequenceShown() {
   input.focus();
 }
 
+// Row of digit tiles; `marks[i]` adds a class to tile i ('ok' | 'wrong').
+const tiles = (digits, marks = []) => el('span', { class: 'dst-tiles' },
+  digits.map((d, i) => el('span', { class: `dst-tile ${marks[i] ?? ''}`.trim() }, d)));
+
 function failed(lastTyped) {
   state = 'failed';
-  const shown = formatSequence(test.sequence);
-  const target = formatSequence(targetSequence(test.sequence, settings.mode));
-  const typed = formatSequence([...test.entered, lastTyped]);
+  const target = targetSequence(test.sequence, settings.mode);
+  const typed = [...test.entered, lastTyped];
+  const pos = typed.length; // 1-based position of the wrong digit
   info.className = 'notice error';
-  info.textContent = `You have failed at a digit sequence length of ${test.sequence.length}. `
-    + `The shown sequence was "${shown}" and you should have entered "${target}" (you entered "${typed}").`;
+  info.replaceChildren(
+    el('strong', {}, `Wrong digit at position ${pos} of ${target.length}.`),
+    ` ${roundSuccesses ? `Your longest correct sequence this round: ${roundSuccesses} digits.` : 'Try again with Restart, or Repeat to retry this length.'}`,
+    el('div', { class: 'dst-compare' },
+      ...(settings.mode !== 'forward' ? [el('span', { class: 'dst-compare-label' }, 'Shown'), tiles(test.sequence)] : []),
+      el('span', { class: 'dst-compare-label' }, settings.mode === 'forward' ? 'Correct' : 'Expected'),
+      tiles(target, target.map((_, i) => (i === pos - 1 ? 'expected' : ''))),
+      el('span', { class: 'dst-compare-label' }, 'You'),
+      tiles(typed, typed.map((_, i) => (i === pos - 1 ? 'wrong' : 'ok')))));
   preview.textContent = '✗';
   input.disabled = true;
   test = null;
+  roundSuccesses = 0;
   primaryBtn.textContent = 'Restart';
   primaryBtn.disabled = repeatBtn.disabled = false;
   primaryBtn.focus();

@@ -24,8 +24,8 @@ test('success, next, failure, repeat and best length', async ({ page }) => {
   await expect(page.locator('#sequence-length')).toHaveText('5 symbols');
   await expect(input).toBeEnabled();
   await input.pressSequentially('12');
-  await expect(page.locator('#info-output')).toContainText('failed at a digit sequence length of 5');
-  await expect(page.locator('#info-output')).toContainText('"1 1 1 1 1"');
+  await expect(page.locator('#info-output')).toContainText('Wrong digit at position');
+  await expect(page.locator('#info-output .dst-tile.wrong')).toHaveCount(1);
   await expect(page.locator('#primary-btn')).toHaveText('Restart');
   await page.click('#repeat-btn');
   await expect(page.locator('#sequence-length')).toHaveText('5 symbols');

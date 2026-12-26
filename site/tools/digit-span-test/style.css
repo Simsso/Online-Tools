@@ -8,3 +8,15 @@
 .dst-entered { text-align: center; font-size: 1.3rem; letter-spacing: .25em; min-height: 1.6em; }
 .dst-buttons { justify-content: center; }
 .field .hint ul { margin: 6px 0 0; padding-left: 1.2em; }
+
+/* failure feedback: expected vs. entered digits */
+.dst-compare { display: grid; grid-template-columns: auto 1fr; gap: 6px 12px; align-items: center; margin-top: 10px; }
+.dst-compare-label { font-size: .85rem; opacity: .8; }
+.dst-tiles { display: flex; flex-wrap: wrap; gap: 4px; }
+.dst-tile {
+  display: inline-grid; place-items: center; min-width: 1.9em; height: 1.9em; border-radius: 6px;
+  background: var(--surface); color: var(--text); border: 1px solid var(--border);
+  font-weight: 600; font-variant-numeric: tabular-nums;
+}
+.dst-tile.expected { border-color: #2e9d55; box-shadow: inset 0 0 0 1px #2e9d55; }
+.dst-tile.wrong { background: #d13b2f; border-color: #d13b2f; color: #fff; }
