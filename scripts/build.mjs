@@ -61,7 +61,7 @@ ${body}
 <footer class="site-footer">
   <div class="wrap">
     <span>&copy; <a href="https://timodenk.com/">Timo Denk</a></span>
-    <span>Runs entirely in your browser &middot; <a href="${SITE.repo}">Open source</a></span>
+    <span><a href="${SITE.repo}">Open source</a></span>
   </div>
 </footer>
 <script type="module" src="/assets/js/site.js"></script>
