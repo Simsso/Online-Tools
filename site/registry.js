@@ -30,7 +30,7 @@ export const CATEGORIES = [
 ];
 
 // Tools shown in the "Featured" section of the home page, in this order.
-export const FEATURED = ['cubic-spline-interpolation', 'digit-span-test', 'piano-note-practice', 'text-to-morse-code'];
+export const FEATURED = ['cubic-spline-interpolation', 'digit-span-test', 'piano-note-practice', 'reaction-time-test', 'text-to-morse-code'];
 
 // Tools that no longer exist. Their URLs redirect to the home page.
 export const REMOVED = ['gmx-login', 'ip-address', 'request-headers', 'website-page-source'];
